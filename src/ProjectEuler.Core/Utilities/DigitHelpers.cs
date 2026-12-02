@@ -19,9 +19,8 @@ public static class DigitHelpers
         return sum;
     }
 
-    public static bool IsPalindrome(long n)
+    public static bool IsPalindrome(string s)
     {
-        var s = n.ToString();
         for (int i = 0, j = s.Length - 1; i < j; i++, j--)
         {
             if (s[i] != s[j])
@@ -29,8 +28,13 @@ public static class DigitHelpers
                 return false;
             }
         }
-
         return true;
+    }
+
+    public static bool IsPalindrome(long n)
+    {
+        var s = n.ToString();
+        return IsPalindrome(s);
     }
 
     public static int GetTriangularNumber(int n) => n * (n + 1) / 2;
