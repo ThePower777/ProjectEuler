@@ -8,46 +8,12 @@ public sealed class Problem0028 : ProblemBase
 
     public override string Solve()
     {
-        const int size = 1001;
-        var cellCount = size * size;
-        var spiral = new int[size, size];
-        var rowOffsets = new[] { 0, 1, 0, -1 };
-        var columnOffsets = new[] { 1, 0, -1, 0 };
-        var row = size / 2;
-        var column = size / 2;
-        var value = 1;
-        var segmentLength = 1;
-        spiral[row, column] = value;
-
-        while (value < cellCount)
+        long sum = 1;
+        for (var ring = 1; ring <= 500; ring++)
         {
-            for (var direction = 0; direction < 4 && value < cellCount; direction++)
-            {
-                for (var step = 0; step < segmentLength && value < cellCount; step++)
-                {
-                    row += rowOffsets[direction];
-                    column += columnOffsets[direction];
-                    spiral[row, column] = ++value;
-                }
-
-                if (direction % 2 == 1)
-                {
-                    segmentLength++;
-                }
-            }
+            var side = 2 * ring + 1;
+            sum += 4L * side * side - 12 * ring;
         }
-
-        var sum = 0L;
-        for (var index = 0; index < size; index++)
-        {
-            sum += spiral[index, index];
-            if (index != size - index - 1)
-            {
-                sum += spiral[index, size - index - 1];
-            }
-        }
-
-        return sum.ToString(); 
+        return sum.ToString();
     }
 }
-

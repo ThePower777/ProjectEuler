@@ -1,6 +1,5 @@
 using System.Numerics;
 using ProjectEuler.Core;
-using ProjectEuler.Core.Utilities;
 
 namespace ProjectEuler.Problems;
 

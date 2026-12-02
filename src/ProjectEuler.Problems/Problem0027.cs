@@ -8,9 +8,9 @@ public sealed class Problem0027 : ProblemBase
 
     public override string Solve()
     {
-        var _maxN = 0;
-        var _maxA = 0;
-        var _maxB = 0;
+        var maxN = 0;
+        var maxA = 0;
+        var maxB = 0;
 
         for (var a = -999; a < 1000; a++)
         {
@@ -21,15 +21,15 @@ public sealed class Problem0027 : ProblemBase
                 {
                     n++;
                 }
-                if (n > _maxN)
+                if (n > maxN)
                 {
-                    _maxN = n;
-                    _maxA = a;
-                    _maxB = b;
+                    maxN = n;
+                    maxA = a;
+                    maxB = b;
                 }
             }
         }
-        return (_maxA * _maxB).ToString();
+        return (maxA * maxB).ToString();
 
     }
 

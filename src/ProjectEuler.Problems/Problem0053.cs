@@ -1,4 +1,3 @@
-using System.Numerics;
 using ProjectEuler.Core;
 using ProjectEuler.Core.Utilities;
 
@@ -15,7 +14,7 @@ public sealed class Problem0053 : ProblemBase
         {
             for (var r = 1; r <= n; r++)
             {
-                var c = DigitHelpers.C(n, r);
+                var c = NumberTheory.Binomial(n, r);
                 if (c > 1000000)
                 {
                     totalNum++;

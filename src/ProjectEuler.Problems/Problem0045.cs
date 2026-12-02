@@ -9,10 +9,10 @@ public sealed class Problem0045 : ProblemBase
 
     public override string Solve()
     {
-        var HexagonalIndex = 144;
+        var hexagonalIndex = 144;
         while (true)
         {
-            var hexagonalNumber = DigitHelpers.GetHexagonNumber(HexagonalIndex);
+            var hexagonalNumber = DigitHelpers.GetHexagonNumber(hexagonalIndex);
             if (hexagonalNumber > 40755)
             {
                 if (DigitHelpers.IsPentagonal(hexagonalNumber) && DigitHelpers.IsTriangular(hexagonalNumber))
@@ -20,7 +20,7 @@ public sealed class Problem0045 : ProblemBase
                     return hexagonalNumber.ToString();
                 }
             }
-            HexagonalIndex++;
+            hexagonalIndex++;
         }
     }
 }

@@ -1,4 +1,3 @@
-using System.Net.WebSockets;
 using System.Numerics;
 using ProjectEuler.Core;
 
@@ -12,7 +11,7 @@ public sealed class Problem0033 : ProblemBase
     {
         var globalNumerator = 1;
         var globalDenominator = 1;
-        for (var i=1; i < 10; i++)
+        for (var i = 1; i < 10; i++)
         {
             for (var j = 1; j < 10; j++)
             {
@@ -22,7 +21,6 @@ public sealed class Problem0033 : ProblemBase
                     var denominator = 10 * j + k;
                     if (numerator < denominator && numerator * k == denominator * i)
                     {
-                        //return $"{numerator}/{denominator}";
                         globalNumerator *= numerator;
                         globalDenominator *= denominator;
                     }
@@ -33,8 +31,5 @@ public sealed class Problem0033 : ProblemBase
         var gcd = BigInteger.GreatestCommonDivisor(globalNumerator, globalDenominator);
 
         return (globalDenominator / gcd).ToString();
-    }   
+    }
 }
-
-    
-

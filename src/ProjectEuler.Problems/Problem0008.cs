@@ -1,4 +1,3 @@
-using System.Numerics;
 using ProjectEuler.Core;
 using ProjectEuler.Core.Utilities;
 
@@ -11,25 +10,21 @@ public sealed class Problem0008 : ProblemBase
     public override string Solve()
     {
         var bigNumber = ReadData("p0008.txt").Trim();
-        BigInteger bigProduct = 0;
+        long bigProduct = 0;
 
-        for (var i=0; i < bigNumber.Length - 13; i++)
+        for (var i = 0; i < bigNumber.Length - 12; i++)
         {
-            BigInteger product = 1;
+            long product = 1;
             for (var j = 0; j < 13; j++)
             {
-                product *= int.Parse(bigNumber[i + j].ToString());
+                product *= bigNumber[i + j] - '0';
             }
             if (product > bigProduct)
             {
-                bigProduct = product;                
+                bigProduct = product;
             }
         }
 
         return bigProduct.ToString();
     }
-
-
 }
-
-

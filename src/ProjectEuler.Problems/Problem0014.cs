@@ -8,8 +8,6 @@ public sealed class Problem0014 : ProblemBase
 
     public override string Title => "Longest Collatz Sequence";
 
-    public static string Solve2() => FindLongestSequenceStart().ToString();
-
     public override string Solve() => FindLongestSequenceStart().ToString();
 
     private static int FindLongestSequenceStart()
