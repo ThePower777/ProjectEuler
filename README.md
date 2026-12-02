@@ -7,7 +7,7 @@ My C# solutions to [Project Euler](https://projecteuler.net) problems.
 
 ## Requirements
 
-- .NET 8 SDK
+- .NET 10 SDK
 
 ## Run
 
@@ -48,8 +48,51 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 
 ## Progress
 
-| # | Title | Time |
+47 problems solved. All run well under the one-minute guideline (total: ~196 ms in Release).
+
+| # | Title | Time (Release) |
 |---|---|---|
-| 1 | Multiples of 3 or 5 | |
-| 2 | Even Fibonacci Numbers | |
-| 3 | Largest Prime Factor | |
+| 1 | Multiples of 3 or 5 | 0.1 ms |
+| 2 | Even Fibonacci Numbers | 0.1 ms |
+| 3 | Largest Prime Factor | 0.8 ms |
+| 4 | Largest Palindrome Product | 2.7 ms |
+| 5 | Smallest Multiple | 0.7 ms |
+| 6 | Sum Square Difference | < 0.1 ms |
+| 7 | 10001st Prime | 3.2 ms |
+| 8 | Largest Product in a Series | 4.0 ms |
+| 9 | Special Pythagorean Triplet | 0.1 ms |
+| 10 | Summation of Primes | 5.2 ms |
+| 11 | Largest Product in a Grid | 0.8 ms |
+| 12 | Highly Divisible Triangular Number | 5.2 ms |
+| 13 | Large Sum | 2.6 ms |
+| 14 | Longest Collatz Sequence | 9.0 ms |
+| 15 | Lattice Paths | 0.2 ms |
+| 16 | Power Digit Sum | 1.3 ms |
+| 18 | Maximum Path Sum I | 0.5 ms |
+| 19 | Counting Sundays | 0.1 ms |
+| 20 | Factorial Digit Sum | 0.1 ms |
+| 21 | Amicable Numbers | 3.5 ms |
+| 22 | Names Scores | 5.7 ms |
+| 23 | Non-Abundant Sums | 7.1 ms |
+| 24 | Lexicographic Permutations | 0.4 ms |
+| 25 | 1000-digit Fibonacci Number | 32.7 ms |
+| 26 | Reciprocal Cycles | 3.5 ms |
+| 27 | Quadratic Primes | 24.3 ms |
+| 28 | Number Spiral Diagonals | 0.1 ms |
+| 29 | Distinct Powers | 7.3 ms |
+| 30 | Digit Fifth Powers | 4.4 ms |
+| 31 | Coin Sums | 0.2 ms |
+| 33 | Digit Cancelling Fractions | 0.1 ms |
+| 34 | Digit Factorials | 8.7 ms |
+| 35 | Circular Primes | 7.3 ms |
+| 38 | Pandigital Multiples | 4.6 ms |
+| 39 | Integer Right Triangles | 0.1 ms |
+| 40 | Champernowne's Constant | 0.1 ms |
+| 42 | Coded Triangle Numbers | 1.2 ms |
+| 43 | Sub-string Divisibility | 0.3 ms |
+| 44 | Pentagon Numbers | 33.6 ms |
+| 45 | Triangular, Pentagonal, and Hexagonal | 1.1 ms |
+| 48 | Self Powers | 6.3 ms |
+| 53 | Combinatoric Selections | 6.5 ms |
+| 63 | Powerful Digit Counts | 0.1 ms |
+| 67 | Maximum Path Sum II | 0.6 ms |
