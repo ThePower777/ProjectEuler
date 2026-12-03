@@ -31,6 +31,16 @@ public static class DigitHelpers
         return true;
     }
 
+    public static bool IsPandigital(string  s)
+    {
+       const string allDigits = "123456789";
+        
+        if (s.Length > 9)
+            return false;
+        var sortedDigits = new string([.. s.OrderBy(c => c)]);
+        return allDigits.StartsWith(sortedDigits);
+    }
+
     public static bool IsPalindrome(long n)
     {
         var s = n.ToString();
