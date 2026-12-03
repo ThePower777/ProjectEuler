@@ -10,8 +10,9 @@ public sealed class Problem0036 : ProblemBase
     public override string Solve()
     {
         const int limit = 1_000_000;
-        var sum =0;
-        for(var i=1; i < limit; i++)
+        var sum = 0;
+
+        for (var i = 1; i < limit; i++)
         {
             if (DigitHelpers.IsPalindrome(i) && DigitHelpers.IsPalindrome(Convert.ToString(i, 2)))
             {
@@ -21,6 +22,4 @@ public sealed class Problem0036 : ProblemBase
 
         return sum.ToString();
     }
-
-  
 }

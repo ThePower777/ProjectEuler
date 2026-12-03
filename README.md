@@ -7,7 +7,7 @@ My C# solutions to [Project Euler](https://projecteuler.net) problems.
 
 ## Requirements
 
-- .NET 10 SDK
+- .NET 11 SDK (pinned in `global.json`)
 
 ## Run
 
@@ -48,7 +48,7 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 
 ## Progress
 
-47 problems solved. All run well under the one-minute guideline (total: ~196 ms in Release).
+45 problems solved. All run well under the one-minute guideline (total: ~196 ms in Release, excluding Problem 36 which is not yet timed).
 
 | # | Title | Time (Release) |
 |---|---|---|
@@ -85,6 +85,7 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 | 33 | Digit Cancelling Fractions | 0.1 ms |
 | 34 | Digit Factorials | 8.7 ms |
 | 35 | Circular Primes | 7.3 ms |
+| 36 | Double-base Palindromes | not yet measured |
 | 38 | Pandigital Multiples | 4.6 ms |
 | 39 | Integer Right Triangles | 0.1 ms |
 | 40 | Champernowne's Constant | 0.1 ms |
