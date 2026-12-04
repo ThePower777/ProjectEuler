@@ -31,6 +31,30 @@ public static class DigitHelpers
         return true;
     }
 
+
+    public static bool IsPermutation(string s1, string s2)
+    {
+        if (s1.Length != s2.Length)
+            return false;
+        var charCount = new Dictionary<char, int>();
+        foreach (var c in s1)
+        {
+            if (charCount.ContainsKey(c))
+                charCount[c]++;
+            else
+                charCount[c] = 1;
+        }
+        foreach (var c in s2)
+        {
+            if (!charCount.ContainsKey(c))
+                return false;
+            charCount[c]--;
+            if (charCount[c] < 0)
+                return false;
+        }
+        return true;
+    }
+
     public static bool IsPandigital(string  s)
     {
        const string allDigits = "123456789";
