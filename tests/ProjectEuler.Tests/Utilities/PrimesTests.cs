@@ -26,5 +26,6 @@ public class PrimesTests
     public void Factorize_returns_primes_with_exponents()
     {
         Assert.Equal([ (2L, 3), (3L, 2), (5L, 1) ], Primes.Factorize(360));
+        Assert.Equal([(2L,3), (3L, 1),(7L,1)], Primes.Factorize(24*7));
     }
 }

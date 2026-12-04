@@ -35,4 +35,11 @@ public class DigitHelpersTests
     {
         Assert.True(DigitHelpers.IsPermutation(s1, s2));
     }
+
+    [Theory]
+    [InlineData(false,"333")]
+    [InlineData(true, "123498765")]
+    public void CheckPandigital(bool value ,string s){
+        Assert.True(DigitHelpers.IsPandigital(s) == value);
+    }
 }
