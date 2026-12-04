@@ -18,9 +18,6 @@ public sealed class Problem0052 : ProblemBase
                 return num.ToString();
             }
             num++;
-
-
-        }                   
-        
+        }                          
     }
 }
