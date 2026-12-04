@@ -7,11 +7,12 @@ public sealed class Problem0041 : ProblemBase
 {
     public override string Title => "Pandigital Prime";
 
+    private static readonly int[] sourceArray = [7, 4];
+
     public override string Solve()
     {
         // n=9,8: digit sum divisible by 9; n=6,5,3,2: divisible by 3 → only n=7 and n=4 can yield primes
-        return new[] { 7, 4 }
-            .SelectMany(n => GetPermutations(Enumerable.Range(1, n).ToArray()))
+        return sourceArray.SelectMany(n => GetPermutations([.. Enumerable.Range(1, n)]))
             .Select(p => p.Aggregate(0L, (acc, d) => acc * 10 + d))
             .Where(x => Primes.IsPrime(x))
             .Max()

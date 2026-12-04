@@ -89,6 +89,7 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 | 38 | Pandigital Multiples | 4.6 ms |
 | 39 | Integer Right Triangles | 0.1 ms |
 | 40 | Champernowne's Constant | 0.1 ms |
+| 41 | Pandigital Prime | 10.2 ms |
 | 42 | Coded Triangle Numbers | 1.2 ms |
 | 43 | Sub-string Divisibility | 0.3 ms |
 | 44 | Pentagon Numbers | 33.6 ms |

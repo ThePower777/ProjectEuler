@@ -39,16 +39,16 @@ public static class DigitHelpers
         var charCount = new Dictionary<char, int>();
         foreach (var c in s1)
         {
-            if (charCount.ContainsKey(c))
-                charCount[c]++;
+            if (charCount.TryGetValue(c, out var value1))
+                charCount[c] = ++value1;
             else
                 charCount[c] = 1;
         }
         foreach (var c in s2)
         {
-            if (!charCount.ContainsKey(c))
+            if (!charCount.TryGetValue(c, out var value2))
                 return false;
-            charCount[c]--;
+            charCount[c] = --value2;
             if (charCount[c] < 0)
                 return false;
         }

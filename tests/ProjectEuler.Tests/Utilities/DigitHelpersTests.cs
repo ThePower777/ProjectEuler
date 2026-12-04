@@ -24,4 +24,15 @@ public class DigitHelpersTests
     {
         Assert.Throws<ArgumentOutOfRangeException>(() => DigitHelpers.GetPandigitalNumbers(value));
     }
+
+    [Theory]
+    [InlineData("123", "321")]
+    [InlineData("123", "132")]
+    [InlineData("123", "213")]
+    [InlineData("123", "231")]
+    [InlineData("123", "312")]   
+    public void CheckPermutation_returns_true_for_permutations(string s1, string s2)
+    {
+        Assert.True(DigitHelpers.IsPermutation(s1, s2));
+    }
 }
