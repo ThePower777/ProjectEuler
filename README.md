@@ -48,7 +48,7 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 
 ## Progress
 
-45 problems solved. All run well under the one-minute guideline (total: ~196 ms in Release, excluding Problem 36 which is not yet timed).
+49 problems solved. All run well under the one-minute guideline (total: ~380 ms in Release).
 
 | # | Title | Time (Release) |
 |---|---|---|
@@ -82,19 +82,22 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 | 29 | Distinct Powers | 7.3 ms |
 | 30 | Digit Fifth Powers | 4.4 ms |
 | 31 | Coin Sums | 0.2 ms |
+| 32 | Pandigital Products | 48.9 ms |
 | 33 | Digit Cancelling Fractions | 0.1 ms |
 | 34 | Digit Factorials | 8.7 ms |
 | 35 | Circular Primes | 7.3 ms |
-| 36 | Double-base Palindromes | not yet measured |
+| 36 | Double-base Palindromes | 12.0 ms |
 | 38 | Pandigital Multiples | 4.6 ms |
 | 39 | Integer Right Triangles | 0.1 ms |
 | 40 | Champernowne's Constant | 0.1 ms |
-| 41 | Pandigital Prime | 10.2 ms |
+| 41 | Pandigital Prime | 18.2 ms |
 | 42 | Coded Triangle Numbers | 1.2 ms |
 | 43 | Sub-string Divisibility | 0.3 ms |
 | 44 | Pentagon Numbers | 33.6 ms |
 | 45 | Triangular, Pentagonal, and Hexagonal | 1.1 ms |
+| 46 | Goldbach's Other Conjecture | 0.4 ms |
 | 48 | Self Powers | 6.3 ms |
+| 49 | Prime Permutations | 53.6 ms |
 | 53 | Combinatoric Selections | 6.5 ms |
 | 63 | Powerful Digit Counts | 0.1 ms |
 | 67 | Maximum Path Sum II | 0.6 ms |
