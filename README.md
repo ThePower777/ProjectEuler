@@ -48,7 +48,7 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 
 ## Progress
 
-50 problems solved. All run well under the one-minute guideline (total: ~422 ms in Release).
+51 problems solved. All run well under the one-minute guideline (total: ~728 ms in Release).
 
 | # | Title | Time (Release) |
 |---|---|---|
@@ -102,3 +102,4 @@ EULER_PROBLEMS=1,2,3 dotnet run -c Release --project benchmarks/ProjectEuler.Ben
 | [58](https://projecteuler.net/problem=58) | Spiral Primes | 42.3 ms |
 | [63](https://projecteuler.net/problem=63) | Powerful Digit Counts | 0.1 ms |
 | [67](https://projecteuler.net/problem=67) | Maximum Path Sum II | 0.6 ms |
+| [69](https://projecteuler.net/problem=69) | Totient Maximum | 305.6 ms |
