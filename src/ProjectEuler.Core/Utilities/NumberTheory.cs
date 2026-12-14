@@ -16,6 +16,23 @@ public static class NumberTheory
         return a;
     }
 
+     public static long Totient(long n)
+    {
+        ArgumentOutOfRangeException.ThrowIfLessThan(n, 1);
+        if (n == 1)
+        {
+            return 1;
+        }
+
+        var result = n;
+        foreach (var (prime, _) in Primes.Factorize(n))
+        {
+            result -= result / prime;
+        }
+
+        return result;
+    }
+
     public static long Lcm(long a, long b) => a / Gcd(a, b) * b;
 
     /// <summary>Computes (b^e) mod m without overflow for m up to ~3·10^9.</summary>
